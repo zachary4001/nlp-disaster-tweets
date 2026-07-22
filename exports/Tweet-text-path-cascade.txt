@@ -1,0 +1,102 @@
+Index	category	text	keyword	keyword_rate	hashtags	true_label	predicted_label
+2177	TP	NBCNightlyNews: Malaysian Officials Say Debris...	debris	1.000000	mh370.	1	1
+7287	TN	The Whirlwind! Scourge of Europe! RT @whedones...	whirlwind	0.318182		0	0
+6025	FP	'Seismic' Apple TV service to stream 25 channe...	seismic	0.588235		0	1
+4095	FN	@weathernetwork here comes the hail!	hail	0.464286		1	0
+471	FN_extra	India shud not give any evidence 2 pak.They wi...	attack	0.720000		1	0
+
+
+======================================================================
+[TP] true=1 pred=1
+RAW: NBCNightlyNews: Malaysian Officials Say Debris Found on Reunion Island Is From #MH370. BillNeelyNBC reports: http://t.co/foUtpwgFWy
+
+-- Hashtags extracted: 'mh370.'
+
+-- STEM path --
+  1. ascii/lowercase:  nbcnightlynews: malaysian officials say debris found on reunion island is from #mh370. billneelynbc reports: http://t.co/foutpwgfwy
+  2. punct/digits/mentions/urls stripped: nbcnightlynews malaysian officials say debris found on reunion island is from mh billneelynbc reports 
+  3. stopwords removed: nbcnightlynews malaysian officials say debris found reunion island mh billneelynbc reports
+  4. stemmed (final):   nbcnightlynew malaysian offici say debri found reunion island mh billneelynbc report
+
+-- LEMMA path --
+  1. tokenized (TweetTokenizer): ['nbcnightlynews', ':', 'malaysian', 'officials', 'say', 'debris', 'found', 'on', 'reunion', 'island', 'is', 'from', '#mh370', '.', 'billneelynbc', 'reports', ':', 'http://t.co/foUtpwgFWy']
+  2. punct/digits/urls stripped: ['nbcnightlynews', 'malaysian', 'officials', 'say', 'debris', 'found', 'on', 'reunion', 'island', 'is', 'from', 'mh', 'billneelynbc', 'reports']
+  3. stopwords removed: ['nbcnightlynews', 'malaysian', 'officials', 'say', 'debris', 'found', 'reunion', 'island', 'mh', 'billneelynbc', 'reports']
+  4. lemmatized: ['nbcnightlynews', 'malaysian', 'official', 'say', 'debris', 'find', 'reunion', 'island', 'mh', 'billneelynbc', 'report']
+  5. vocab filtered (final): malaysian official say debris find reunion island report
+
+======================================================================
+[TN] true=0 pred=0
+RAW: The Whirlwind! Scourge of Europe! RT @whedonesque Or you could just watch the Fanged Four http://t.co/Q0JHDcU6Ly
+
+-- Hashtags extracted: ''
+
+-- STEM path --
+  1. ascii/lowercase:  the whirlwind! scourge of europe! rt @whedonesque or you could just watch the fanged four http://t.co/q0jhdcu6ly
+  2. punct/digits/mentions/urls stripped: the whirlwind scourge of europe rt whedonesque or you could just watch the fanged four 
+  3. stopwords removed: whirlwind scourge europe rt whedonesque could watch fanged four
+  4. stemmed (final):   whirlwind scourg europ rt whedonesqu could watch fang four
+
+-- LEMMA path --
+  1. tokenized (TweetTokenizer): ['the', 'whirlwind', '!', 'scourge', 'of', 'europe', '!', 'rt', 'or', 'you', 'could', 'just', 'watch', 'the', 'fanged', 'four', 'http://t.co/Q0JHDcU6Ly']
+  2. punct/digits/urls stripped: ['the', 'whirlwind', 'scourge', 'of', 'europe', 'rt', 'or', 'you', 'could', 'just', 'watch', 'the', 'fanged', 'four']
+  3. stopwords removed: ['whirlwind', 'scourge', 'europe', 'rt', 'could', 'watch', 'fanged', 'four']
+  4. lemmatized: ['whirlwind', 'scourge', 'europe', 'rt', 'could', 'watch', 'fanged', 'four']
+  5. vocab filtered (final): whirlwind scourge could watch fanged four
+
+======================================================================
+[FP] true=0 pred=1
+RAW: 'Seismic' Apple TV service to stream 25 channels across all d... http://t.co/zqMtrBKaS0 | https://t.co/YEqq3BZX3g http://t.co/kmVrZaSXY4
+
+-- Hashtags extracted: ''
+
+-- STEM path --
+  1. ascii/lowercase:  'seismic' apple tv service to stream 25 channels across all d... http://t.co/zqmtrbkas0 | https://t.co/yeqq3bzx3g http://t.co/kmvrzasxy4
+  2. punct/digits/mentions/urls stripped: seismic apple tv service to stream  channels across all d    
+  3. stopwords removed: seismic apple tv service stream channels across
+  4. stemmed (final):   seismic appl tv servic stream channel across
+
+-- LEMMA path --
+  1. tokenized (TweetTokenizer): ["'", 'seismic', "'", 'apple', 'tv', 'service', 'to', 'stream', '25', 'channels', 'across', 'all', 'd', '...', 'http://t.co/zqMtrBKaS0', '|', 'https://t.co/YEqq3BZX3g', 'http://t.co/kmVrZaSXY4']
+  2. punct/digits/urls stripped: ['seismic', 'apple', 'tv', 'service', 'to', 'stream', 'channels', 'across', 'all', 'd']
+  3. stopwords removed: ['seismic', 'apple', 'tv', 'service', 'stream', 'channels', 'across']
+  4. lemmatized: ['seismic', 'apple', 'tv', 'service', 'stream', 'channel', 'across']
+  5. vocab filtered (final): seismic apple service stream channel across
+
+======================================================================
+[FN] true=1 pred=0
+RAW: @weathernetwork here comes the hail!
+
+-- Hashtags extracted: ''
+
+-- STEM path --
+  1. ascii/lowercase:  @weathernetwork here comes the hail!
+  2. punct/digits/mentions/urls stripped: weathernetwork here comes the hail
+  3. stopwords removed: weathernetwork comes hail
+  4. stemmed (final):   weathernetwork come hail
+
+-- LEMMA path --
+  1. tokenized (TweetTokenizer): ['here', 'comes', 'the', 'hail', '!']
+  2. punct/digits/urls stripped: ['here', 'comes', 'the', 'hail']
+  3. stopwords removed: ['comes', 'hail']
+  4. lemmatized: ['come', 'hail']
+  5. vocab filtered (final): come hail
+
+======================================================================
+[FN_extra] true=1 pred=0
+RAW: India shud not give any evidence 2 pak.They will share with terrorists &amp; use for next attack.Share with oth contries https://t.co/qioPbTIUVu
+
+-- Hashtags extracted: ''
+
+-- STEM path --
+  1. ascii/lowercase:  india shud not give any evidence 2 pak.they will share with terrorists &amp; use for next attack.share with oth contries https://t.co/qiopbtiuvu
+  2. punct/digits/mentions/urls stripped: india shud not give any evidence  pakthey will share with terrorists amp use for next attackshare with oth contries 
+  3. stopwords removed: india shud give evidence pakthey share terrorists amp use next attackshare oth contries
+  4. stemmed (final):   india shud give evid pakthey share terrorist amp use next attackshar oth contri
+
+-- LEMMA path --
+  1. tokenized (TweetTokenizer): ['india', 'shud', 'not', 'give', 'any', 'evidence', '2', 'pak.they', 'will', 'share', 'with', 'terrorists', '&', 'use', 'for', 'next', 'attack.share', 'with', 'oth', 'contries', 'https://t.co/qioPbTIUVu']
+  2. punct/digits/urls stripped: ['india', 'shud', 'not', 'give', 'any', 'evidence', 'pakthey', 'will', 'share', 'with', 'terrorists', 'use', 'for', 'next', 'attackshare', 'with', 'oth', 'contries']
+  3. stopwords removed: ['india', 'shud', 'give', 'evidence', 'pakthey', 'share', 'terrorists', 'use', 'next', 'attackshare', 'oth', 'contries']
+  4. lemmatized: ['india', 'shud', 'give', 'evidence', 'pakthey', 'share', 'terrorist', 'use', 'next', 'attackshare', 'oth', 'contries']
+  5. vocab filtered (final): india give evidence share terrorist use next

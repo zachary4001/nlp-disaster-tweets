@@ -1,0 +1,82 @@
+Evaluation Export -- nlp-disaster-tweets -- 2026-07-14 12:51
+============================================================
+
+DECISION BOUNDARY (closest to threshold)
+------------------------------------------------------------
+                                                                                                                                              text       keyword                     hashtags  true_label  predicted_label  confidence  correct
+2982           #Islamic #state issue a new holiday #brochure lovely swimming pool for drowning in shooting range and the downside it costs a #bomb      drowning  islamic state brochure bomb           0                0    0.499251     True
+4107                            @Haley_Whaley Hailstorm Hey There is a Secret Trick to get 375.000 Gems Clash ofClans check them now on my Profile     hailstorm                                        0                0    0.497002     True
+6074     Sinkhole Selfies: You Wont Believe What's In The Brooklyn Sinkhole!: \n        Sinkhole Sel... http://t.co/OYY9MGW7HN @hinterestin #funny      sinkhole                        funny           0                0    0.493811     True
+2861       Heat wave is relentless:  91å¡F Feels Like 100 Humidity 55% +\nrelentless drought too: now Dominicana. I know is worse in other places.       drought                                        1                1    0.506342     True
+1903                                                                     Oil prices falling but drivers could reap benefits http://t.co/QlTwhoJqYA       crushed                                        0                1    0.506454    False
+3314                                                                                                  30 seconds for my bitches to evacuate ??????      evacuate                                        0                0    0.492819     True
+6267                           RT @tonyhsieh: 'The person who dances with you in the rain will most likely walk with you in the storm.' -Anonymous         storm                                        0                0    0.490893     True
+3674                                                                                                             Fatality  https://t.co/407V1y4HHg      fatality                                        0                0    0.486692     True
+3667                                                                                                                                     Fatality!      fatality                                        0                0    0.486692     True
+1080                                                If I fall is men GOD @Praiz8 is d bomb well av always known dat since 2008 bigger u I pray sir          bomb                                        1                1    0.514169     True
+6671                                                                                                               Am I hearing thunder or trucks?       thunder                                        0                1    0.515383    False
+4489                                                                            You messed up my feeling like a hurricane damaged this broken home     hurricane                                        0                0    0.483226     True
+3004                                            @RetiredFilth people in sydney woke up to the whole sky being red after a dust storm..like unreal.  dust%20storm                                        1                1    0.517608     True
+450                                                                                Demi stans really think Heart Attack sold 5/6 million copies ??        attack                                        0                1    0.519182    False
+227       During the 1960s the oryx a symbol of the Arabian Peninsula were annihilated by hunters. \nhttp://t.co/yangEQBUQW http://t.co/jQ2eH5KGLt   annihilated                                        1                1    0.520353     True
+6741                                                                   My room looks like a tornado passed through it and my OCD is not having it.       tornado                                        0                1    0.521999    False
+3300                                                                            cancel the fucking show. Evacuate MetLife  https://t.co/SkQ8oUcM3R      evacuate                                        0                1    0.524092    False
+2801                                                                                          @Hollyorange8 my day has been a disaster of emotions      disaster                                        0                1    0.524652    False
+2774  $10M SETTLEMENT attained using our illustrations to help jurors understand the true devastation of internal injuries: http://t.co/2BaXg1WdPP   devastation                                        1                0    0.466768    False
+7265  NEW YORK: A whirlwind day of activities in New York. Breakfast at the Millennium Hotel United Nations Plaza. Lunch... http://t.co/laYZBA9y8h     whirlwind                                        0                1    0.535114    False
+
+TRUE POSITIVES
+------------------------------------------------------------
+                                                                                                                                                text      keyword           hashtags  true_label  predicted_label
+2177             NBCNightlyNews: Malaysian Officials Say Debris Found on Reunion Island Is From #MH370. BillNeelyNBC reports: http://t.co/foUtpwgFWy       debris             mh370.           1                1
+7232                                       Ukraine argues for US weapons during Pelosi's visit to Kiev http://t.co/jnN0kRNXvY http://t.co/5LOiWuyv5r      weapons                              1                1
+4442       @mylittlepwnies3 @Early__May @AnathemaZhiv @TonySandos much of which has to do with lebanon 80s attack/ iran hostage crisis/ Libya Pan am      hostage                              1                1
+87    RT nAAYf: First accident in years. Turning onto Chandanee Magu from near MMA. Taxi rammed into me while I was halfway turned. Everyone confÛ_     accident                              1                1
+5313        Families to sue over Legionnaires: More than 40 families affected by the fatal outbreak o... http://t.co/3hTJ2PypSg #News #check #follow     outbreak  news check follow           1                1
+1289          Mad River Complex fires have burned 14028 acres 8% contained: The Mad River Complex fires in Trinity County ... http://t.co/LfNIPpNOtO       burned                              1                1
+5249                                                           Refugio oil spill may have been costlier bigger than projected http://t.co/OSJUrFDDkt  oil%20spill                              1                1
+5628                                                             y'all read 12000 Nigerian refugees repatriated from Cameroon http://t.co/aVwE1LBvhn     refugees                              1                1
+3333                 13000 evacuated as California firefighters fight flames to save homes. #RockyFire http://t.co/tB52o146tx http://t.co/tsbTiGDSDT    evacuated          rockyfire           1                1
+3292                                                                              If you did a cannon ball into the ocean then Japan would evacuate.     evacuate                              1                1
+
+TRUE NEGATIVES
+------------------------------------------------------------
+                                                                                                                                             text     keyword hashtags  true_label  predicted_label
+7287                             The Whirlwind! Scourge of Europe! RT @whedonesque Or you could just watch the Fanged Four http://t.co/Q0JHDcU6Ly   whirlwind                    0                0
+6667                             Purple Heart Vet Finds Jihad Threat on His Car at Mall: ÛÏAll of you Islamaphobe vets... http://t.co/hWnyXXKczz      threat                    0                0
+6007                                                                This Looney Tunes-Blake Griffin commercial screams their making a Space Jam 2     screams                    0                0
+695             @dmac1043 Colorado is a Spanish word ([Latin origin] meaning 'reddish' or 'colored')  all you dummies are pronouncing it wrong!!!     blazing                    0                0
+6500     Parental experience may help coral offspring survive climate change: Preconditioning adult corals to increased... http://t.co/N9c3i9v8gO     survive                    0                0
+4740  Check This Deal : http://t.co/uOoYgBb6aZ Sivan Health and Fitness Basalt Lava Hot Stone Massage Kit with 36 PieceÛ_ http://t.co/JJxcnwBp15        lava                    0                0
+5846                                                                                                                    Always gotta ruin my mood        ruin                    0                0
+5168                                                                                               Dc I love you but please obliterate power girl  obliterate                    0                0
+746                                                             they say bad things happen for a reason\nbut no wise words gonna stop te bleeding    bleeding                    0                0
+1122                            Me trying to pass lax with my family ends up by me having to run after the ball after it gets bombed over my head      bombed                    0                0
+
+FALSE POSITIVES
+------------------------------------------------------------
+                                                                                                                                              text               keyword                       hashtags  true_label  predicted_label
+6025      'Seismic' Apple TV service to stream 25 channels across all d... http://t.co/zqMtrBKaS0 | https://t.co/YEqq3BZX3g http://t.co/kmVrZaSXY4               seismic                                          0                1
+591                                     #world FedEx no longer to transport bioterror germs in wake of anthrax lab mishaps  http://t.co/5zDbTktwW7             bioterror                          world           0                1
+6671                                                                                                               Am I hearing thunder or trucks?               thunder                                          0                1
+4765                                          #NowPlaying 'The Lightning Strike' de Snow Patrol de A Hundred Million Suns ? http://t.co/GrzcHkDF37             lightning                     nowplaying           0                1
+6348        CAP: 'the DRIVE Act represents the failure of Senate Republicans to address the structural shortfalls plaguing the Highway Trust Fund'  structural%20failure                                          0                1
+2801                                                                                          @Hollyorange8 my day has been a disaster of emotions              disaster                                          0                1
+166                                                                           My phone looks like it was in a car ship airplane accident. Terrible   airplane%20accident                                          0                1
+7467                   ME says many of these wounds could be fatal some rather quickly others slower and a couple not lethal at all. #KerrickTrial                wounds                   kerricktrial           0                1
+3786                                                                                                Our garbage truck really caught on fire lmfao.          fire%20truck                                          0                1
+5116  Check out this awesome profile on #GE's swimming #robot used in #nuclear reactors! http://t.co/HRc3oxQUIK #innovation http://t.co/wNPTvbM5T7     nuclear%20reactor  ge's robot nuclear innovation           0                1
+
+FALSE NEGATIVES
+------------------------------------------------------------
+                                                                                                                                                  text    keyword            hashtags  true_label  predicted_label
+4095                                                                                                              @weathernetwork here comes the hail!       hail                               1                0
+471   India shud not give any evidence 2 pak.They will share with terrorists &amp; use for next attack.Share with oth contries https://t.co/qioPbTIUVu     attack                               1                0
+5806            Football hooligan jailed for rioting before game in Scotland was already banned from matches in England #UkNews http://t.co/q5mp2Q6Hy8    rioting              uknews           1                0
+5018                                           @marc_holl @NenniCook @AitchKayCee @vixstuart @benjbeckwith It's not pretty ??#disaster #GBBO #mudslide   mudslide       gbbo mudslide           1                0
+2250                                             Why are you deluged with low self-image? Take the quiz: http://t.co/XsPqdOrIqj http://t.co/CQYvFR4UCy    deluged                               1                0
+5780                                                                         Bloody hell it's already been upgraded to 'rioting'. #hyperbole #saintsfc    rioting  hyperbole saintsfc           1                0
+7271                                 Whirlwind Medusa Audio Snake: 16 microphone inputs 0 returns 150 ft http://t.co/mxkAlMQpdb http://t.co/8KZnhtYtt9  whirlwind                               1                0
+3564        I've experienced the smell of rotting potatoes for the first time. The Famine must have been awful if the whole country smelled like that.     famine                               1                0
+3477                                 GAElite 0    Explosion Greg 2 [Top 3rd] [0 Out] [0 balls] [0 strikes] ... No one on [P: #16 Morgan Orchard] [B: ]  explosion                  16           1                0
+5026                                                                                                                @SophieWisey I couldn't. #mudslide   mudslide            mudslide           1                0
